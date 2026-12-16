@@ -1,0 +1,1 @@
+{"version":1,"source":"KRX Open API etf_bydd_trd","generatedAt":"2026-12-16T09:24:28.920Z","code":"0277X0","name":"더제이 코스피액티브","from":"2026-12-15","to":"2026-12-15","fields":["date","open","high","low","close"],"rowCount":1,"missingCount":0,"missingSample":[],"rows":[["2026-12-15",9725,9725,9260,9470]]}
